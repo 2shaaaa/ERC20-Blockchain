@@ -1,0 +1,44 @@
+console.log("remaining allowance:", ethers.formatUnits(await token.allowance(owner.address, spender.address), 18));
+console.log("spender:", ethers.formatUnits(await token.balanceOf(spender.address), 18));
+console.log("receiver:", ethers.formatUnits(await token.balanceOf(receiver.address), 18));
+console.log("owner:", ethers.formatUnits(await token.balanceOf(owner.address), 18));
+);
+  ethers.parseUnits("25", 18)
+  receiver.address,
+  owner.address,
+await token.connect(spender).transferFrom(
+ethers.formatUnits(await token.allowance(owner.address, spender.address), 18)
+await token.connect(owner).approve(spender.address, ethers.parseUnits("100", 18))
+(await token.balanceOf(spender.address)).toString()
+(await token.balanceOf(owner.address)).toString()
+const token = await ethers.getContractAt("MyToken", tokenAddr);
+const tokenAddr = "0x5FbDB2315678afecb367f032d93F642f64180aa3";
+const [owner, spender, receiver] = await ethers.getSigners();
+let allowance = await tokenContract.allowance(owner.address, spender.address);
+const tokenContract = new ethers.Contract(contractAddress, MyToken.interface, ethers.provider);
+const MyToken = await ethers.getContractFactory("MyToken");
+const [owner, spender, recipient] = await ethers.getSigners();
+let contractAddress = "0x5FbDB2315678afecb367f032d93F642f64180aa3";
+let allowance = await tokenContract.allowance(owner.address, spender.address);
+const tokenContract = new ethers.Contract(contractAddress, MyToken.interface, ethers.provider);
+const MyToken = await ethers.getContractFactory("MyToken");
+let contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+const [owner, spender, recipient] = await ethers.getSigners();
+let allowance = await tokenContract.allowance(owner.address, spender.address);
+console.log(`Allowance hiện tại: ${ethers.formatEther(allowance)} CRT`);
+let allowance = await tokenContract.allowance(owner.address, spender.address);
+const tokenContract = new ethers.Contract(contractAddress, MyToken.interface, ethers.provider);
+const MyToken = await ethers.getContractFactory("MyToken");
+const [owner, spender, recipient] = await ethers.getSigners();
+let contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+let contracAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+const contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+que
+var contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+const contractAddress = "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853";
+let allowance = await tokenContract.allowance(owner.address, spender.address);
+const tokenContract = new ethers.Contract(contractAddress, MyToken.interface, ethers.provider);
+const MyToken = await ethers.getContractFactory("MyToken");
+const contractAddress = "0xCf7Ed3AccA5a467e9e704C703E8D87F634fB0Fc9";
+const [owner, spender, recipient] = await ethers.getSigners();
